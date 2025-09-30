@@ -1,0 +1,53 @@
+/* Styles pour ArticleStockCard - identique Angular */
+.custom-border {
+  border: 2px solid #9ca1a6;
+  border-radius: 5px;
+  margin-bottom: 1px;
+  background-color: #fff;
+}
+
+.custom-border-right {
+  border-right: 2px solid #9ca1a6 !important;
+}
+
+.blue-color {
+  color: #037bfe;
+}
+
+.btn-link {
+  color: #037bfe;
+  text-decoration: none;
+}
+
+.btn-link:hover {
+  color: #025bb8;
+  text-decoration: underline;
+}
+
+.accordion .card {
+  border: none;
+}
+
+.accordion .card-body {
+  padding: 0;
+}
+
+.btn-block {
+  display: block;
+  width: 100%;
+}
+
+.modal.show {
+  display: block !important;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .custom-border {
+    margin-bottom: 10px;
+  }
+  
+  .col-md-1, .col-md-3, .col-md-5 {
+    margin-bottom: 10px;
+  }
+}

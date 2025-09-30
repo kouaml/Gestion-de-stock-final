@@ -1,0 +1,27 @@
+.custom-border {
+  border: 1px solid #dee2e6;
+  border-radius: 5px;
+  margin-bottom: 10px;
+}
+
+.custom-border-right {
+  border-right: 1px solid #dee2e6;
+}
+
+.blue-color {
+  color: #007bff;
+}
+
+.btn-link {
+  text-decoration: none;
+  padding: 0.25rem 0.5rem;
+  font-size: 0.875rem;
+}
+
+.btn-link:hover {
+  text-decoration: underline;
+}
+
+.btn-link.text-danger:hover {
+  color: #dc3545 !important;
+}

@@ -1,0 +1,25 @@
+server:
+  port: 8081
+
+spring:
+  datasource:
+    url: jdbc:postgresql://localhost:5432/gestion_stock
+    driver-class-name: org.postgresql.Driver
+    username: postgres
+    password: 1234.Kglo.
+
+  jpa:
+    database-platform: org.hibernate.dialect.PostgreSQLDialect
+    hibernate:
+      ddl-auto: update
+    show-sql: true
+
+jwt:
+  secret: mySecretKey123456789012345678901234567890
+  expiration: 86400000
+
+flickr:
+  apiKey: your_flickr_api_key
+  apiSecret: your_flickr_api_secret
+  appKey: your_flickr_app_key
+  appSecret: your_flickr_app_secret

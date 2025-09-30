@@ -1,0 +1,44 @@
+body {
+  margin: 0;
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', 'Oxygen',
+    'Ubuntu', 'Cantarell', 'Fira Sans', 'Droid Sans', 'Helvetica Neue',
+    sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  background-color: #eff2f5 !important;
+}
+
+/* Styles globaux identiques Angular */
+.backgroung-grey {
+  background-color: #eff2f5 !important;
+}
+
+.border-none {
+  border: none !important;
+}
+
+.min-height-80 {
+  min-height: 80px;
+}
+
+.custom-border-right {
+  border-right: 2px solid #9ca1a6 !important;
+}
+
+.custom-border {
+  border: solid #9ca1a6;
+  border-radius: 5px;
+}
+
+.blue-color {
+  color: #037bfe;
+}
+
+.hidden {
+  display: none;
+}
+
+code {
+  font-family: source-code-pro, Menlo, Monaco, Consolas, 'Courier New',
+    monospace;
+}

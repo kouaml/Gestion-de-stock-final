@@ -1,0 +1,283 @@
+/* Styles améliorés pour la page des mouvements de stock */
+
+/* Bordures et cartes */
+.custom-border {
+  border: 1px solid #dee2e6;
+  border-radius: 12px;
+  transition: all 0.3s ease;
+  box-shadow: 0 2px 4px rgba(0,0,0,0.05);
+}
+
+.custom-border:hover {
+  box-shadow: 0 6px 15px rgba(0,0,0,0.1);
+  transform: translateY(-2px);
+}
+
+.custom-border-right {
+  border-right: 1px solid #dee2e6;
+}
+
+.blue-color {
+  color: #007bff;
+}
+
+/* Accordéon Bootstrap personnalisé */
+.accordion .card {
+  border: 1px solid #dee2e6;
+  border-radius: 15px;
+  margin-bottom: 20px;
+  box-shadow: 0 3px 10px rgba(0,0,0,0.08);
+  transition: all 0.3s ease;
+  overflow: hidden;
+}
+
+.accordion .card:hover {
+  box-shadow: 0 8px 25px rgba(0,0,0,0.12);
+  transform: translateY(-3px);
+}
+
+.accordion .card-body {
+  padding: 25px;
+}
+
+.accordion .btn {
+  background: none;
+  border: none;
+  text-decoration: none;
+  color: inherit;
+  width: 100%;
+  text-align: left;
+  padding: 0;
+}
+
+.accordion .btn:focus {
+  box-shadow: none;
+}
+
+/* Images d'articles */
+.article-image {
+  border-radius: 12px;
+  object-fit: cover;
+  transition: all 0.3s ease;
+  box-shadow: 0 3px 8px rgba(0,0,0,0.1);
+}
+
+.article-image:hover {
+  transform: scale(1.05);
+  box-shadow: 0 6px 20px rgba(0,0,0,0.15);
+}
+
+/* Boutons d'action */
+.btn-sm {
+  padding: 10px 16px;
+  font-size: 0.875rem;
+  border-radius: 10px;
+  transition: all 0.3s ease;
+  font-weight: 500;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+}
+
+.btn-sm:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 6px 15px rgba(0,0,0,0.15);
+}
+
+.btn-link {
+  color: #007bff;
+  text-decoration: none;
+  transition: all 0.3s ease;
+  font-weight: 500;
+}
+
+.btn-link:hover {
+  color: #0056b3;
+  text-decoration: none;
+  transform: translateY(-1px);
+}
+
+/* Historique des mouvements */
+.collapse {
+  transition: all 0.4s ease;
+}
+
+.movement-row {
+  padding: 18px;
+  border-bottom: 1px solid #f1f3f4;
+  transition: all 0.3s ease;
+  border-radius: 8px;
+  margin-bottom: 3px;
+}
+
+.movement-row:hover {
+  background-color: #f8f9fa;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.05);
+  transform: translateX(5px);
+}
+
+.movement-row:last-child {
+  border-bottom: none;
+}
+
+/* Modals Bootstrap améliorés */
+.modal-content {
+  border: none;
+  border-radius: 18px;
+  box-shadow: 0 20px 40px rgba(0,0,0,0.15);
+  overflow: hidden;
+}
+
+.modal-header {
+  background: #f8f9fa;
+  border-bottom: 1px solid #e9ecef;
+  padding: 22px 25px;
+}
+
+.modal-title {
+  font-weight: 600;
+  color: #495057;
+  font-size: 1.15rem;
+}
+
+.modal-body {
+  padding: 30px 25px;
+}
+
+.form-control {
+  border: 1px solid #ced4da;
+  border-radius: 10px;
+  padding: 14px 16px;
+  transition: all 0.3s ease;
+  font-size: 0.95rem;
+}
+
+.form-control:focus {
+  border-color: #007bff;
+  box-shadow: 0 0 0 0.2rem rgba(0,123,255,0.15);
+  transform: translateY(-1px);
+}
+
+.form-label {
+  font-weight: 500;
+  color: #495057;
+  margin-bottom: 10px;
+  font-size: 0.9rem;
+}
+
+/* Alertes */
+.alert {
+  border: none;
+  border-radius: 12px;
+  padding: 16px 20px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.05);
+}
+
+/* Animations fluides */
+@keyframes slideDown {
+  from {
+    opacity: 0;
+    transform: translateY(-15px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: scale(0.95);
+  }
+  to {
+    opacity: 1;
+    transform: scale(1);
+  }
+}
+
+.card {
+  animation: slideDown 0.5s ease;
+}
+
+.modal {
+  animation: fadeIn 0.3s ease;
+}
+
+/* Titres et textes - uniquement pour la page mouvements */
+.stock-movements h1 {
+  font-weight: 600;
+  color: #2c3e50;
+  margin-bottom: 8px;
+}
+
+.stock-movements h3 {
+  font-weight: 500;
+  letter-spacing: -0.3px;
+}
+
+.stock-movements h5 {
+  font-weight: 500;
+}
+
+.stock-movements .text-muted {
+  font-size: 0.9rem;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .custom-border {
+    margin-bottom: 12px;
+  }
+  
+  .btn-sm {
+    font-size: 0.8rem;
+    padding: 8px 12px;
+  }
+  
+  .modal-body {
+    padding: 25px 20px;
+  }
+  
+  .accordion .card-body {
+    padding: 20px;
+  }
+}
+
+/* Scrollbar personnalisée */
+::-webkit-scrollbar {
+  width: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: #f8f9fa;
+  border-radius: 3px;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #ced4da;
+  border-radius: 3px;
+  transition: background 0.3s ease;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #adb5bd;
+}
+
+/* Espacement amélioré */
+.row {
+  margin-left: -8px;
+  margin-right: -8px;
+}
+
+.row > [class*="col-"] {
+  padding-left: 8px;
+  padding-right: 8px;
+}
+
+/* Focus states améliorés */
+.btn:focus {
+  box-shadow: 0 0 0 0.2rem rgba(0,123,255,0.15);
+}
+
+.close:focus {
+  box-shadow: 0 0 0 0.2rem rgba(0,123,255,0.15);
+}
